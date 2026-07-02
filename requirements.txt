@@ -1,0 +1,50 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# CWT Weather AI Trading Agent — Python dependencies
+# Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Agent Framework ──────────────────────────────────────────────────────────
+# The NousResearch Hermes Agent SDK is the intended top-level orchestration
+# framework. It is not published on PyPI for Python 3.14 at build time, so the
+# orchestrator implements the *exact same* subagent fan-out pattern using
+# Python's native asyncio.gather (see agents/orchestrator.py docstring and
+# PROMPT_CYCLE.md "Detail 5"). Uncomment to use the real SDK where available:
+# hermes-agent>=0.14.0
+
+# ── HTTP clients ─────────────────────────────────────────────────────────────
+httpx>=0.27.0
+requests>=2.31.0
+
+# ── Apify (data scraping) ────────────────────────────────────────────────────
+apify-client>=1.7.0
+
+# ── Data processing ──────────────────────────────────────────────────────────
+numpy>=1.26.0
+scipy>=1.13.0
+
+# ── Database ─────────────────────────────────────────────────────────────────
+# sqlite3 ships with the Python standard library — no dependency required.
+
+# ── API backend ──────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+
+# ── Scheduling ───────────────────────────────────────────────────────────────
+schedule>=1.2.2
+
+# ── Telegram bot (bonus) ─────────────────────────────────────────────────────
+# Implemented via the Telegram Bot HTTP API using httpx (see telegram/bot.py),
+# so no extra dependency is required. The official SDK is optional:
+# python-telegram-bot[webhooks]>=22.6
+
+# ── Environment ──────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+python-dateutil>=2.9.0
+pytz>=2024.1
+
+# ── Testing ──────────────────────────────────────────────────────────────────
+pytest>=8.2.0
+pytest-asyncio>=0.23.0

@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Database (runtime state)
+cwt_agent.db
+cwt_agent.db-wal
+cwt_agent.db-shm
+
+# Node / UI
+ui/node_modules/
+ui/dist/
+ui/.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

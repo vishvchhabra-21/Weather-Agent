@@ -1,0 +1,6 @@
+# Apify actors used by the CWT Weather AI Trading Agent
+# (FR-APIFY-06 / RULE 7) — one actor id per line
+filip_cicvarek/weather-data-scraper  # first used 2026-06-29 22:59:42Z
+cloud9_ai/open-meteo-scraper  # first used 2026-06-29 22:59:42Z
+congism/polymarket-markets-scraper  # first used 2026-06-29 22:59:42Z
+ryanclinton/weather-forecast-search  # first used 2026-06-29 22:59:42Z

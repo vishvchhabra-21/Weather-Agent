@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-06-30T20:53:25.809045+00:00",
+  "period": {
+    "start": "2026-06-23",
+    "end": "2026-06-30"
+  },
+  "overall": {
+    "starting_bankroll": 1000.0,
+    "ending_bankroll": 1088.38,
+    "total_roi_pct": 8.84,
+    "total_trades": 52,
+    "resolved_trades": 52,
+    "wins": 35,
+    "losses": 17,
+    "win_rate_pct": 67.31,
+    "avg_edge_pct": 13.89,
+    "avg_position_size_usd": 46.86,
+    "total_volume_usd": 2436.69,
+    "sharpe_ratio": 0.084,
+    "max_drawdown_pct": 19.64,
+    "avg_brier_score": 0.2256,
+    "circuit_breaker_triggers": 0
+  },
+  "by_city": {
+    "chi": {
+      "trades": 14,
+      "win_rate": 0.6429,
+      "roi": -0.0096,
+      "brier": 0.2572,
+      "avg_edge": 0.14
+    },
+    "hkg": {
+      "trades": 8,
+      "win_rate": 0.875,
+      "roi": 0.0861,
+      "brier": 0.1305,
+      "avg_edge": 0.1351
+    },
+    "lon": {
+      "trades": 1,
+      "win_rate": 1.0,
+      "roi": 0.0184,
+      "brier": 0.066,
+      "avg_edge": 0.1301
+    },
+    "mia": {
+      "trades": 14,
+      "win_rate": 0.5,
+      "roi": -0.0745,
+      "brier": 0.2826,
+      "avg_edge": 0.1399
+    },
+    "nyc": {
+      "trades": 14,
+      "win_rate": 0.7857,
+      "roi": 0.1024,
+      "brier": 0.1713,
+      "avg_edge": 0.1402
+    },
+    "par": {
+      "trades": 1,
+      "win_rate": 0.0,
+      "roi": -0.0343,
+      "brier": 0.6672,
+      "avg_edge": 0.1298
+    }
+  }
+}
