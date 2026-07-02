@@ -49,6 +49,13 @@ weather subagent per city, fanned out in parallel. Because the Hermes SDK is not
 installable on this Python build, the identical subagent fan-out is implemented
 with `asyncio.gather` (documented in `agents/orchestrator.py`).
 
+**Framework note:** `hermes-agent` (the orchestration SDK) isn't published on
+PyPI for the Python build this runs on, so `agents/orchestrator.py` hand-implements
+the same async fan-out pattern the SDK would provide — one subagent per city,
+gathered in parallel with isolated error handling. This is separate from the
+**Hermes-3-Llama-3.1** model, which the agent does use for LLM reasoning, called
+via OpenRouter's free tier (see `LLM_MODEL` in `.env.example`).
+
 ---
 
 ## 3. Quick Start
@@ -269,10 +276,9 @@ LOSS / HEDGE scenarios. Tests run against an isolated temp database.
 
 ## 12. Submission Notes
 
-- **Repository:** _add public GitHub link here_
-- **Video:** _add Loom/screen-recording link of the agent running + placing trades_
-- **Apify tokens used:** see `apify_tokens_used.txt`
-- **Statistical results:** see `results/statistical_results.json`
+- **Repository:** https://github.com/vishvchhabra-21/Weather-Agent
+- **Apify token used:** sent by email (not committed to the repo) — the 4 actors it authenticates are listed in `apify_tokens_used.txt`.
+- **Output examples:** in place of a screen-recording, `results/screenshots/` has 4 PNGs taken while the agent was actively cycling — Overview, Positions (open positions + filled/resolved trade history), Agent Log (live TRADE/EDGE/RISK/DATA/LLM lines), and Cities. `results/statistical_results.json` holds the 7-day backtest headline (+8.84% ROI, 67.31% win rate, 52 resolved trades across 13 cities).
 - **Submit to:** gilad@crowdwisdomtrading.com
 
 ---
